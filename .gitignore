@@ -1,0 +1,17 @@
+*
+!README.md
+!requirements.txt
+!.gitignore
+!src/
+!src/**
+!deliverables/
+!deliverables/infer.py
+!checkpoints/
+!checkpoints/restormer/
+!checkpoints/restormer/best.pt
+!checkpoints/restormer/history.jsonl
+!restored_outputs/
+!restored_outputs/**
+__pycache__/
+*.pyc
+src/cloud/
